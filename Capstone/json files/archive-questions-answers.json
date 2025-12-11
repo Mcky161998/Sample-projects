@@ -1,0 +1,27 @@
+{
+    "Sample Category": {
+        "questions": [
+            "Sample Question"
+        ],
+        "answer": "Sample&nbsp;Answer"
+    },
+    "Archive sample": {
+        "questions": [
+            "test",
+            "testing"
+        ],
+        "answer": "yes&nbsp;yes&nbsp;yes"
+    },
+    "Test Category": {
+        "questions": [
+            "Test Question"
+        ],
+        "answer": "Test&nbsp;Answer"
+    },
+    "Sample": {
+        "questions": [
+            "sample"
+        ],
+        "answer": "samples"
+    }
+}
